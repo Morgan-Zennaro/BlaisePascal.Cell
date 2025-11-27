@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docs", "Docs", "{6C83A596-D32D-B35F-00DD-F0C99B673980}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Src", "Src", "{A214F18D-F945-4955-8765-31A6146AE2A7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Test", "Test", "{3A53F5DC-1FC6-428A-A1C6-E66C9CB44292}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.Cell.Domain", "src\BlaisePascal.Cell.Domain\BlaisePascal.Cell.Domain.csproj", "{363F5982-6448-4771-86AD-AA280C63A279}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.Cell.Tests", "BlaisePascal.Cell.Tests\BlaisePascal.Cell.Tests.csproj", "{9487C010-1A52-4A58-9664-6F42DE6CC659}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{363F5982-6448-4771-86AD-AA280C63A279}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{363F5982-6448-4771-86AD-AA280C63A279}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{363F5982-6448-4771-86AD-AA280C63A279}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{363F5982-6448-4771-86AD-AA280C63A279}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9487C010-1A52-4A58-9664-6F42DE6CC659}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9487C010-1A52-4A58-9664-6F42DE6CC659}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9487C010-1A52-4A58-9664-6F42DE6CC659}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9487C010-1A52-4A58-9664-6F42DE6CC659}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{363F5982-6448-4771-86AD-AA280C63A279} = {A214F18D-F945-4955-8765-31A6146AE2A7}
+		{9487C010-1A52-4A58-9664-6F42DE6CC659} = {3A53F5DC-1FC6-428A-A1C6-E66C9CB44292}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC7C1433-996D-48A7-BFE6-20B855F38483}
+	EndGlobalSection
+EndGlobal
